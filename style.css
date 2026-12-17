@@ -182,3 +182,5 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .choice .ttl{font-size:15px;font-weight:700;margin-bottom:8px;display:flex;gap:8px;align-items:center}
 .choice .lv{font-size:12px;font-weight:600;color:var(--accent);border:1px solid var(--accent);padding:0 8px}
 .src{font-size:12px;color:var(--muted);line-height:1.6;margin-top:6px}
+.spec:empty,.sfm:empty{display:none}
+.age span b{display:inline;color:inherit;font-size:inherit;font-weight:600}
